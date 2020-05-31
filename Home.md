@@ -1,1 +1,1 @@
-Welcome to the Summer-2020-Reserach-Project wiki!
+# A statistical, governmental, and historical approach to understanding Maine's political story.  
